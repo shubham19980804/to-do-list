@@ -1,0 +1,3 @@
+<<<<  Go to pdroject main directory and type npm install
+>>  then run npm run dev
+<< access app at http://localhost:5173/
